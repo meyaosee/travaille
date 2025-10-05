@@ -1,0 +1,309 @@
+body{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.nav-item{
+    margin: 20px;
+}
+#logo{
+    width: 300px;
+    height: 33px;
+    padding-left: 100px;
+    margin-left: auto;
+}
+#logo1{
+    display: block;
+    margin: 0 auto;
+    height: auto;
+    width: 50px;
+}
+.lead h1{
+      font-family: "Work Sans", sans-serif;
+     font-optical-sizing: auto;
+     font-weight: 300;
+    font-style: normal;
+    text-align: center;
+    color: #00a892;
+    font-size: 2.125rem;
+    margin-top: 10px;
+}
+.lead p{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+ font-size: medium;
+ color: #667070;
+line-height: 1.75;
+}
+
+.flip-card{
+    perspective: 1000px;
+    cursor: pointer;
+}
+    .flip-card-inner {
+      position: relative;
+      width: 80%;
+      height: 350px;
+      text-align: center;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+     
+    }
+      .flip-card:hover  .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-card-front,
+    .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+      color: white;
+    }
+    .icon-top {
+      font-size: 20px;
+      position: relative;
+      margin-right: 100%;
+    
+    }
+    .patients { background-color: #00ccb1; }
+    .doctors { background-color: #3d83df; }
+    .clinics { background-color: #1b2734; }
+
+    .flip-card-back {
+      transform: rotateY(180deg);
+    }
+    .columns a {
+
+
+    }
+    h6 {
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .columns a {
+      color: white;
+      text-decoration: none; 
+    }
+    .columns a:hover {
+      text-decoration: underline;
+      color: #d0f6f0;
+    }
+    .culture h1{
+    font-family: "Work Sans", sans-serif;
+     font-weight: 400;
+    text-align: center;
+    color: #00a892;
+    font-size: 30px;
+     }
+.culture h1{
+    float: left;
+    font-size: 1.725em;
+    margin: .25em 0 .35em;
+    padding-right: 1em;
+    width: 33%;
+     }
+
+#jameda,
+#tuotempo,
+#gipo,
+#clinicloud,
+#feegow,
+#mydr {
+  width: 100px;
+  height: auto;
+}
+
+.brand-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* espace entre logos */
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+  flex-wrap: wrap; /* permet de passer à la ligne si petit écran */
+}
+
+.brand-logo li svg {
+  width: 190px;   /* ✅ taille uniforme */
+  height: auto;   /* garde le ratio */
+  fill: #00a892;
+   transition: transform 0.3s ease;
+}
+
+.brand-logo li svg:hover {
+  transform: scale(1.1); /* petit effet au survol */
+  fill: #008f7b;
+}
+ul li img {   /* taille uniforme */
+  fill: #00a892;
+  transition: transform 0.3s ease;  /* animation fluide */
+}
+
+ul li img:hover {
+  transform: scale(1.1);  /* zoom léger au survol */
+  fill: #008f7b;
+}
+#feegow, #mydr {
+  width: 100px;
+  filter: brightness(0) saturate(100%) invert(56%) sepia(98%) saturate(341%) hue-rotate(124deg) brightness(94%) contrast(92%);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+#feegow:hover, #mydr:hover {
+  transform: scale(1.1);
+  filter: brightness(0) saturate(100%) invert(47%) sepia(89%) saturate(442%) hue-rotate(127deg) brightness(91%) contrast(90%);
+}
+
+.containeer{
+display: flex;
+ flex-wrap: wrap;
+ max-width: 1500px;
+ margin: 0 auto;
+
+
+}
+.stats-section {
+  background: linear-gradient(135deg, #e9f9f7, #dff6f3);
+  padding: 60px 20px;
+}
+.stats-left h2 {
+  font-size: 2rem;
+  color: #00a892;
+  margin-bottom: 20px;
+}
+.stats-left p {
+  font-size: 1rem;
+  color: #555;
+  max-width: 400px;
+}
+.stats-left {
+  flex: 1;
+  min-width: 300px;
+}
+.stats-right {
+  flex: 1;
+  min-width: 200px;
+  display: grid;
+  grid-template-columns: 1fr 1fr ;
+  gap: 20px;
+}
+.stats-right .card {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.stats-right .card:hover {
+  transform: translateY(-5px);
+}
+
+.stats-right .card h3 {
+  color: #00a892;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.stats-right .card p{
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.stats-right .card img{
+  width: 30px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.world h1{
+   font-family: "Work Sans", sans-serif;
+     font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    color: #00a892;
+    font-size: 2.125rem;
+    
+}
+.world p{
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: medium;
+ color: #667070;
+  line-height: 1.75;
+  text-align: center;
+}
+.pays .card{
+  width: 100%;
+ border-radius: 10px;
+ 
+}
+.pays .card:hover{
+   box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+   cursor: pointer;
+}
+.animated-card {
+  opacity: 0;
+  transform: translateX(80px);
+  animation: fadeUp 1s ease-out forwards;
+  animation-timeline: view();
+  animation-range: entry 0% cover 50%;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateX(90px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+.OPPENING{
+  text-align: center;
+   font-family: "Roboto", sans-serif;
+}
+.OPPENING h1{
+   font-family: "Roboto", sans-serif;
+  color: #333;
+  font-size: 20px;
+}
+.OPPENING.btn{
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  
+}
+footer{
+  text-align: center;
+}
+footer a{
+  color: orange;
+  text-decoration: none;
+  font-size: 15px;
+
+}
+footer a:hover{
+  text-decoration: underline;
+}
